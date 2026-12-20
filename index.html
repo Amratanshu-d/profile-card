@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Amratanshu Dwivedi, Software Engineer. Personal profile and digital contact card.">
+  <meta name="theme-color" content="#f8f6f3">
+  <title>Amratanshu Dwivedi — Software Engineer</title>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('profile-theme');
+      document.documentElement.dataset.theme = savedTheme === 'light' || savedTheme === 'dark'
+        ? savedTheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    } catch {}
+  </script>
+  <link rel="icon" href="portrait.jpg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+  <header class="site-header">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="nav-container">
+      <a class="brand" href="#home" aria-label="Amratanshu Dwivedi — Home">
+        <span class="brand-mark">ad<span>.</span></span>
+        <span class="brand-name">Amratanshu<span> Dwivedi</span></span>
+      </a>
+      <nav class="navigation" aria-label="Main navigation">
+        <a class="nav-link active" href="#home" aria-current="location">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#connect">Connect</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span class="sun-icon" aria-hidden="true">☼</span>
+        <span class="theme-label">Light</span>
+        <span class="theme-switch" aria-hidden="true"><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero section" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> HELLO, I'M</p>
+          <h1 id="hero-title">Amratanshu<br><span>Dwivedi<span class="name-period">.</span></span></h1>
+          <p class="profession">Software Engineer <span aria-hidden="true"></span></p>
+          <p class="hero-description">I build Python tools that let people use voice commands to run tasks, translate speech, and automate publishing.</p>
+          <div class="hero-actions">
+            <a href="#about" class="button button-primary">Explore my profile <span aria-hidden="true">↘</span></a>
+            <a class="button button-secondary" href="Amratanshu_Dwivedi_Resume.pdf" download="Amratanshu_Dwivedi_Resume.pdf">Download resume <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="profile-stage" aria-label="Personal profile card">
+          <div class="stage-pattern" aria-hidden="true"></div>
+          <div class="stage-ring ring-one" aria-hidden="true"></div>
+          <div class="stage-ring ring-two" aria-hidden="true"></div>
+          <div class="stage-orb" aria-hidden="true"></div>
+          <div class="profile-card">
+            <div class="card-top"><span class="card-brand">ad.</span><span class="card-label">PERSONAL PROFILE</span></div>
+            <div class="card-visual">
+              <img class="portrait" src="portrait.jpg" alt="Amratanshu Dwivedi" fetchpriority="high">
+            </div>
+            <div class="card-bottom">
+              <div><p class="card-name">Amratanshu Dwivedi</p><p class="card-role">Software Engineer</p></div>
+              <a class="card-arrow" href="#connect" aria-label="Go to contact card">↗</a>
+            </div>
+          </div>
+          <div class="stage-caption"><span class="caption-line"></span> BHOPAL · MADHYA PRADESH · INDIA</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-mouse" aria-hidden="true"><span></span></span> Scroll to explore <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section id="about" class="section about-section" aria-labelledby="about-title">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span class="eyebrow-dot"></span> ABOUT ME</p>
+          <h2 id="about-title">Engineering <em>experience.</em></h2></div>
+          <p>I'm a software engineering intern at KyronDataTech, working remotely since September 2026. I build MCP servers that connect language models to software tools.</p>
+        </div>
+        <div class="project-scroll">
+          <div class="project-window">
+            <div class="principles-grid">
+          <article class="principle-card reveal">
+            <span class="principle-icon" aria-hidden="true">C</span>
+            <h3>Clembot</h3><p>I built a cross-platform voice assistant that handles simple commands directly and uses Gemini, Ollama, or OpenAI to plan more complex tasks.</p>
+          </article>
+          <article class="principle-card reveal" style="--delay: 90ms">
+            <span class="principle-icon" aria-hidden="true">&lt;/&gt;</span>
+            <h3>RPA Bot</h3><p>I developed a local automation platform where people can assemble publishing workflows from plugins and approve content before it goes live.</p>
+          </article>
+          <article class="principle-card reveal" style="--delay: 180ms">
+            <span class="principle-icon" aria-hidden="true">Aa</span>
+            <h3>Voice Translator</h3><p>I added speech translation to KyronDataTech's content management system for schools.</p>
+          </article>
+            </div>
+          </div>
+        </div>
+        <div class="details reveal">
+          <h3>Technical skills</h3>
+          <p>Python, FastAPI, Playwright, Pydantic, PostgreSQL, MySQL, React, Docker, and Git</p>
+          <h3>Education</h3>
+          <p>B.Tech at Oriental Institute of Science and Technology, expected June 2027</p>
+          <h3>Research</h3>
+          <p>My December 2025 paper in JETIR studied how special tokens and fine-tuning can protect language models against indirect prompt injection. On Gemma-2B, the approach reduced the attack success rate by 91.4%. <a href="https://www.jetir.org/view?paper=JETIR2512310">Read the paper ↗</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="connect" class="section connect-section" aria-labelledby="connect-title">
+      <div class="section-inner connect-inner">
+        <div class="connect-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> CONNECT</p>
+          <h2 id="connect-title">Let's stay<br><em>connected.</em></h2>
+          <p>Based in Bhopal, India, and open to relocation.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="amratanshu-dwivedi.vcf" download="amratanshu-dwivedi.vcf">Save contact <span aria-hidden="true">↓</span></a>
+            <button class="button button-secondary share-button" type="button">Share profile <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+        <div class="mini-card reveal" style="--delay: 140ms">
+          <span class="mini-monogram" aria-hidden="true">AD<span>.</span></span>
+          <p>Amratanshu Dwivedi</p>
+          <span>Software Engineer</span>
+          <div class="mini-divider"></div>
+          <address>
+            <a href="mailto:amratanshudwivedi@gmail.com">amratanshudwivedi@gmail.com</a>
+            <a href="tel:+917000026210">+91 70000 26210</a>
+            <a href="https://github.com/Amratanshu-d/">GitHub · Amratanshu-d ↗</a>
+          </address>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner"><p>© <span id="year">2026</span> Amratanshu Dwivedi</p><a href="#home">Back to top <span aria-hidden="true">↑</span></a></div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite" hidden></div>
+  <script>
+    if (location.protocol === 'file:') {
+      const downloads = document.createElement('script');
+      downloads.src = 'offline-downloads.js';
+      document.body.append(downloads);
+    }
+  </script>
+</body>
+</html>

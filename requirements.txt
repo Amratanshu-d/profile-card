@@ -1,0 +1,2 @@
+# No third-party Python packages are required.
+# The optional local preview server uses Python 3's built-in http.server.
